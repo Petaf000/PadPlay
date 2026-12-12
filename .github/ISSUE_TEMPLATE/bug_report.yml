@@ -25,10 +25,10 @@ body:
   - type: input
     id: session-code
     attributes:
-      label: Session code / 照合の番号
+      label: Report number / 報告の番号
       description: |
         The same 8 characters are in the PC's report ([host]) and the phone's report ([summary]) for the same game run, so the two can be matched. Filled in when you open this form from PadPlay Debug → Report.
-        同じゲームの起動なら、PC の報告([host])とスマホの報告([summary])に同じ 8 文字が出ます。PadPlay デバッグ → 報告のタブから開くと入っています。
+        同じゲームの起動なら、PC の報告([host])とスマホの報告([summary])に同じ報告の番号(8 文字)が出ます。PadPlay Debug の「報告」のタブからこのフォームを開くと入っています。
       placeholder: "e.g. ea32-94c7"
   - type: textarea
     id: pc-report
@@ -43,19 +43,19 @@ body:
     attributes:
       label: Phone report (PadPlay app) / スマホの報告(PadPlay のアプリ)
       description: |
-        In the app: About (i) → Report a problem → Copy. Also shown under "Could not connect".
-        アプリの「このアプリについて」(i)→「問題を報告する」→「コピー」。「つながりません」の下にもあります。
+        In the app: About and licenses (i) → Report a problem → Copy. Also shown under "Couldn't connect".
+        アプリの「このアプリについて・ライセンス」(i)→「問題を報告する」→「コピー」。「つながりませんでした」の下にもあります。
       render: text
   - type: input
     id: sdk
     attributes:
-      label: PadPlay SDK version / SDK の版
+      label: PadPlay SDK version / SDK のバージョン
       description: Only if you paste no PC report (it has the version). / PC の報告を貼らない時だけ(報告に入っています)。
-      placeholder: "e.g. 1.0.0 (PadPlay SDK or PadPlay Lite)"
+      placeholder: "e.g. 1.1.0"
   - type: input
     id: unity
     attributes:
-      label: Unity version / Unity の版
+      label: Unity version / Unity のバージョン
       description: Only if you paste no PC report. / PC の報告を貼らない時だけ。
       placeholder: "e.g. 6000.0.67f1"
   - type: input

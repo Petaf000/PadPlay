@@ -5,8 +5,8 @@ body:
   - type: markdown
     attributes:
       value: |
-        **This page is public.** In the app, open About (i) → Report a problem → Copy, and paste it below. Your name and Wi-Fi name are not in it. If you do not want it to be public, use "Send by email" in the app instead.
-        **このページはだれでも読めます。** アプリの「このアプリについて」(i)→「問題を報告する」→「コピー」を押して、下に貼ってください。名前や Wi-Fi の名前は入っていません。公開したくない時は、アプリの「メールで送る」を使ってください。
+        **This page is public.** In the app, open About and licenses (i) → Report a problem → Copy, and paste it below. Your name and Wi-Fi name are not in it. If you do not want it to be public, use "Send by email" in the app instead.
+        **このページはだれでも読めます。** アプリの「このアプリについて・ライセンス」(i)→「問題を報告する」→「コピー」を押して、下に貼ってください。名前や Wi-Fi の名前は入っていません。公開したくない時は、アプリの「メールで送る」を使ってください。
   - type: textarea
     id: what
     attributes:
@@ -18,7 +18,7 @@ body:
     id: phone-report
     attributes:
       label: Phone report / スマホの報告
-      description: About (i) → Report a problem → Copy. / 「このアプリについて」(i)→「問題を報告する」→「コピー」。
+      description: About and licenses (i) → Report a problem → Copy. / 「このアプリについて・ライセンス」(i)→「問題を報告する」→「コピー」。
       render: text
     validations:
       required: true
