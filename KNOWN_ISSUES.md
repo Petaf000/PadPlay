@@ -21,7 +21,7 @@ For PadPlay SDK 1.1.0 and the PadPlay app 1.1.0. The full list is in the [docume
 | Android | Android 10, Samsung Galaxy S9+ (one device) |
 | iPhone | iPhone 11 (one device) |
 
-Other GPUs, Windows' software H.264 encoder, macOS / Linux hosts, HDRP and other phones may work but have not been tested yet. Reports from other devices are welcome.
+Other GPUs, Windows' software H.264 encoder and other phones may work but have not been tested yet. Reports from other devices are welcome.
 
 ### Limitations
 - **Same LAN only.** No internet play. Guest Wi-Fi and "AP isolation" often keep devices from seeing each other.
@@ -50,7 +50,7 @@ Other GPUs, Windows' software H.264 encoder, macOS / Linux hosts, HDRP and other
 | Android | Android 10、Samsung Galaxy S9+(1 台) |
 | iPhone | iPhone 11(1 台) |
 
-ほかの GPU・Windows のソフトウェアの H.264 エンコーダー・macOS / Linux のホスト・HDRP・ほかのスマホでも動く可能性はありますが、まだ確かめていません。ほかの機種で試した結果を教えていただけると助かります。
+ほかの GPU・Windows のソフトウェアの H.264 エンコーダー・ほかのスマホでも動く可能性はありますが、まだ確かめていません。ほかの機種で試した結果を教えていただけると助かります。
 
 ### 制限
 - **同じ LAN の中だけ**で使えます。インターネット越しには使えません。ゲスト用の Wi-Fi や「AP アイソレーション」では端末どうしが見えないことが多いです。
